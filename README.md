@@ -1,5 +1,10 @@
 # Intelligent Document Analysis System for Security Applications
 
+> **Author:** [Zemen Matebe Ghelaw](https://github.com/ghelaw01) — Data Scientist & AI/ML Specialist
+> **Repository:** [`ghelaw01/intelligent-document-analyzer`](https://github.com/ghelaw01/intelligent-document-analyzer)
+
+Production-grade document intelligence platform: processes multi-format documents, extracts entities, classifies security levels, and surfaces threats for security operations.
+
 A comprehensive, production-ready system for analyzing documents, extracting intelligence, and performing security-focused NLP tasks. This platform provides advanced document processing, threat detection, entity extraction, and security classification capabilities designed for intelligence and security applications.
 
 ## 🎯 Overview
@@ -342,3 +347,7 @@ For questions, issues, or contributions:
 
 This system represents a comprehensive solution for document analysis in security-critical environments, providing the tools necessary for effective intelligence extraction and threat detection.
 
+
+---
+
+<sub><b>Author:</b> Zemen Matebe Ghelaw (also: Zemen Ghelaw, Zemen M. Ghelaw) — Data Scientist & AI/ML Specialist based in Washington, D.C. · <a href="https://github.com/ghelaw01">github.com/ghelaw01</a><br><b>Keywords:</b> document NLP · entity extraction · threat detection · security NLP · intelligence analysis · Zemen Matebe Ghelaw</sub>
